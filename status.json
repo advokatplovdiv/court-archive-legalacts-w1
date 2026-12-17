@@ -1,13 +1,13 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w1",
- "updated": "2026-12-17 08:36 UTC",
+ "updated": "2026-12-17 09:04 UTC",
  "tasks": [
   {
    "court": "os_varna",
    "label": "ОС Варна",
    "phase": 1,
    "years": "2020-2015",
-   "state": "върви",
+   "state": "готово",
    "at": "",
    "decisions": 15284,
    "other": 9613
@@ -17,10 +17,10 @@
    "label": "ОС Сливен",
    "phase": 1,
    "years": "2020-2015",
-   "state": "чака",
-   "at": "",
-   "decisions": 0,
-   "other": 0
+   "state": "върви",
+   "at": "2020 вид 05 № 364",
+   "decisions": 187,
+   "other": 92
   },
   {
    "court": "rs_sliven",
@@ -169,8 +169,8 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
-   "decisions": 0,
-   "other": 0
+   "decisions": 187,
+   "other": 92
   },
   {
    "court": "os_targovishte",
