@@ -68,7 +68,8 @@
     "АНД",
     "ЧАНД"
    ]
-  }
+  },
+  "only_decisions": true
  },
  {
   "court": "rs_veliko_tarnovo",
@@ -93,7 +94,8 @@
     "АНД",
     "ЧАНД"
    ]
-  }
+  },
+  "only_decisions": true
  },
  {
   "court": "rs_lom",
@@ -118,7 +120,8 @@
     "АНД",
     "ЧАНД"
    ]
-  }
+  },
+  "only_decisions": true
  },
  {
   "court": "rs_petrich",
@@ -143,7 +146,8 @@
     "АНД",
     "ЧАНД"
    ]
-  }
+  },
+  "only_decisions": true
  },
  {
   "court": "rs_provadiya",
@@ -168,7 +172,8 @@
     "АНД",
     "ЧАНД"
    ]
-  }
+  },
+  "only_decisions": true
  },
  {
   "court": "rs_sevlievo",
@@ -193,7 +198,8 @@
     "АНД",
     "ЧАНД"
    ]
-  }
+  },
+  "only_decisions": true
  },
  {
   "court": "rs_kozloduy",
@@ -218,7 +224,8 @@
     "АНД",
     "ЧАНД"
    ]
-  }
+  },
+  "only_decisions": true
  },
  {
   "court": "rs_chirpan",
@@ -243,7 +250,8 @@
     "АНД",
     "ЧАНД"
    ]
-  }
+  },
+  "only_decisions": true
  },
  {
   "court": "rs_isperih",
@@ -268,7 +276,8 @@
     "АНД",
     "ЧАНД"
    ]
-  }
+  },
+  "only_decisions": true
  },
  {
   "court": "rs_tutrakan",
@@ -293,7 +302,8 @@
     "АНД",
     "ЧАНД"
    ]
-  }
+  },
+  "only_decisions": true
  },
  {
   "court": "rs_kubrat",
@@ -318,7 +328,8 @@
     "АНД",
     "ЧАНД"
    ]
-  }
+  },
+  "only_decisions": true
  },
  {
   "court": "rs_etropole",
@@ -343,7 +354,8 @@
     "АНД",
     "ЧАНД"
    ]
-  }
+  },
+  "only_decisions": true
  },
  {
   "court": "os_varna",
@@ -527,7 +539,8 @@
     "АНД",
     "ЧАНД"
    ]
-  }
+  },
+  "only_decisions": true
  },
  {
   "court": "rs_veliko_tarnovo",
@@ -551,7 +564,8 @@
     "АНД",
     "ЧАНД"
    ]
-  }
+  },
+  "only_decisions": true
  },
  {
   "court": "rs_lom",
@@ -575,7 +589,8 @@
     "АНД",
     "ЧАНД"
    ]
-  }
+  },
+  "only_decisions": true
  },
  {
   "court": "rs_petrich",
@@ -599,7 +614,8 @@
     "АНД",
     "ЧАНД"
    ]
-  }
+  },
+  "only_decisions": true
  },
  {
   "court": "rs_provadiya",
@@ -623,7 +639,8 @@
     "АНД",
     "ЧАНД"
    ]
-  }
+  },
+  "only_decisions": true
  },
  {
   "court": "rs_sevlievo",
@@ -647,7 +664,8 @@
     "АНД",
     "ЧАНД"
    ]
-  }
+  },
+  "only_decisions": true
  },
  {
   "court": "rs_kozloduy",
@@ -671,7 +689,8 @@
     "АНД",
     "ЧАНД"
    ]
-  }
+  },
+  "only_decisions": true
  },
  {
   "court": "rs_chirpan",
@@ -695,7 +714,8 @@
     "АНД",
     "ЧАНД"
    ]
-  }
+  },
+  "only_decisions": true
  },
  {
   "court": "rs_isperih",
@@ -719,7 +739,8 @@
     "АНД",
     "ЧАНД"
    ]
-  }
+  },
+  "only_decisions": true
  },
  {
   "court": "rs_tutrakan",
@@ -743,7 +764,8 @@
     "АНД",
     "ЧАНД"
    ]
-  }
+  },
+  "only_decisions": true
  },
  {
   "court": "rs_kubrat",
@@ -767,7 +789,8 @@
     "АНД",
     "ЧАНД"
    ]
-  }
+  },
+  "only_decisions": true
  },
  {
   "court": "rs_etropole",
@@ -791,7 +814,8 @@
     "АНД",
     "ЧАНД"
    ]
-  }
+  },
+  "only_decisions": true
  },
  {
   "court": "rs_kula",
@@ -815,7 +839,8 @@
     "АНД",
     "ЧАНД"
    ]
-  }
+  },
+  "only_decisions": true
  },
  {
   "court": "rs_ivaylovgrad",
@@ -839,6 +864,7 @@
     "АНД",
     "ЧАНД"
    ]
-  }
+  },
+  "only_decisions": true
  }
 ]
