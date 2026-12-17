@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w1",
- "updated": "2026-12-17 21:04 UTC",
+ "updated": "2026-12-17 21:40 UTC",
  "tasks": [
   {
    "court": "os_varna",
@@ -18,9 +18,9 @@
    "phase": 1,
    "years": "2020-2015",
    "state": "върви",
-   "at": "2016 вид 09 № 1",
-   "decisions": 1978,
-   "other": 1292
+   "at": "2015 вид 05 № 1",
+   "decisions": 2047,
+   "other": 1316
   },
   {
    "court": "rs_sliven",
@@ -169,8 +169,8 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
-   "decisions": 1978,
-   "other": 1292
+   "decisions": 2047,
+   "other": 1316
   },
   {
    "court": "os_targovishte",
