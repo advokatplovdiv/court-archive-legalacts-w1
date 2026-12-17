@@ -8,15 +8,10 @@
   "os_varna"
  ],
  "pause_until": 0,
- "cycle_reqs": 1207,
+ "cycle_reqs": 1376,
  "disc": 0,
  "blocked_runs": 0,
- "gapq": [
-  [
-   1,
-   2017
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
  "gapstats": {
   "os_varna": {
@@ -66,6 +61,11 @@
     "probed": 91,
     "found_cases": 6,
     "acts": 6
+   },
+   "2017": {
+    "probed": 83,
+    "found_cases": 6,
+    "acts": 7
    }
   }
  }
