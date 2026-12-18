@@ -2,14 +2,14 @@
  "task": 2,
  "year_i": 1,
  "kind_i": 1,
- "n": 1154,
- "misses": 1,
+ "n": 1470,
+ "misses": 4,
  "done_tasks": [
   "os_varna",
   "os_sliven"
  ],
  "pause_until": 0,
- "cycle_reqs": 480,
+ "cycle_reqs": 1107,
  "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
