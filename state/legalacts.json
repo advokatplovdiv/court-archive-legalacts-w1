@@ -1,18 +1,23 @@
 {
  "task": 2,
- "year_i": 0,
- "kind_i": 1,
- "n": 1160,
- "misses": 1,
+ "year_i": 1,
+ "kind_i": 0,
+ "n": 1,
+ "misses": 0,
  "done_tasks": [
   "os_varna",
   "os_sliven"
  ],
- "pause_until": 1797574351.7908967,
- "cycle_reqs": 1400,
- "disc": 1,
+ "pause_until": 0,
+ "cycle_reqs": 723,
+ "disc": 0,
  "blocked_runs": 0,
- "gapq": [],
+ "gapq": [
+  [
+   2,
+   2020
+  ]
+ ],
  "gapv": 1,
  "gapstats": {
   "os_varna": {
