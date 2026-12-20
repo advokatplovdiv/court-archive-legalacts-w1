@@ -12,12 +12,7 @@
  "cycle_reqs": 915,
  "disc": 0,
  "blocked_runs": 0,
- "gapq": [
-  [
-   2,
-   2016
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
  "gapstats": {
   "os_varna": {
@@ -101,6 +96,11 @@
     "acts": 0
    },
    "2017": {
+    "probed": 0,
+    "found_cases": 0,
+    "acts": 0
+   },
+   "2016": {
     "probed": 0,
     "found_cases": 0,
     "acts": 0
