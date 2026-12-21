@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w1",
- "updated": "2026-12-21 20:17 UTC",
+ "updated": "2026-12-21 20:47 UTC",
  "tasks": [
   {
    "court": "os_varna",
@@ -38,8 +38,8 @@
    "phase": 1,
    "years": "2020-2015",
    "state": "върви",
-   "at": "2018 вид 02 № 457",
-   "decisions": 2844,
+   "at": "2018 вид 02 № 694",
+   "decisions": 2885,
    "other": 0
   },
   {
@@ -143,86 +143,6 @@
    "other": 0
   },
   {
-   "court": "os_varna",
-   "label": "ОС Варна",
-   "phase": 2,
-   "years": "2014-2010",
-   "state": "чака",
-   "at": "",
-   "decisions": 15284,
-   "other": 9613
-  },
-  {
-   "court": "os_veliko_tarnovo",
-   "label": "ОС Велико Търново",
-   "phase": 2,
-   "years": "2014-2010",
-   "state": "чака",
-   "at": "",
-   "decisions": 0,
-   "other": 0
-  },
-  {
-   "court": "os_sliven",
-   "label": "ОС Сливен",
-   "phase": 2,
-   "years": "2014-2010",
-   "state": "чака",
-   "at": "",
-   "decisions": 2448,
-   "other": 1514
-  },
-  {
-   "court": "os_targovishte",
-   "label": "ОС Търговище",
-   "phase": 2,
-   "years": "2014-2010",
-   "state": "чака",
-   "at": "",
-   "decisions": 0,
-   "other": 0
-  },
-  {
-   "court": "adms_burgas",
-   "label": "АдмС Бургас",
-   "phase": 2,
-   "years": "2014-2010",
-   "state": "чака",
-   "at": "",
-   "decisions": 0,
-   "other": 0
-  },
-  {
-   "court": "adms_pleven",
-   "label": "АдмС Плевен",
-   "phase": 2,
-   "years": "2014-2010",
-   "state": "чака",
-   "at": "",
-   "decisions": 0,
-   "other": 0
-  },
-  {
-   "court": "adms_kardzhali",
-   "label": "АдмС Кърджали",
-   "phase": 2,
-   "years": "2014-2010",
-   "state": "чака",
-   "at": "",
-   "decisions": 0,
-   "other": 0
-  },
-  {
-   "court": "adms_silistra",
-   "label": "АдмС Силистра",
-   "phase": 2,
-   "years": "2014-2010",
-   "state": "чака",
-   "at": "",
-   "decisions": 0,
-   "other": 0
-  },
-  {
    "court": "rs_sliven",
    "label": "РС Сливен",
    "phase": 2,
@@ -239,7 +159,7 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
-   "decisions": 2844,
+   "decisions": 2885,
    "other": 0
   },
   {
