@@ -2,15 +2,15 @@
  "task": 3,
  "year_i": 2,
  "kind_i": 1,
- "n": 694,
- "misses": 0,
+ "n": 1004,
+ "misses": 3,
  "done_tasks": [
   "os_varna",
   "os_sliven",
   "rs_sliven"
  ],
  "pause_until": 0,
- "cycle_reqs": 453,
+ "cycle_reqs": 1026,
  "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
