@@ -2,8 +2,8 @@
  "task": 3,
  "year_i": 3,
  "kind_i": 0,
- "n": 1412,
- "misses": 1,
+ "n": 1459,
+ "misses": 15,
  "done_tasks": [
   "os_varna",
   "os_sliven",
