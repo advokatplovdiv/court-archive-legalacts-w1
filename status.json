@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w1",
- "updated": "2026-12-23 20:45 UTC",
+ "updated": "2026-12-23 21:21 UTC",
  "tasks": [
   {
    "court": "os_varna",
@@ -37,7 +37,7 @@
    "label": "РС Велико Търново",
    "phase": 1,
    "years": "2020-2015",
-   "state": "върви",
+   "state": "готово",
    "at": "",
    "decisions": 6546,
    "other": 0
@@ -47,9 +47,9 @@
    "label": "РС Лом",
    "phase": 1,
    "years": "2020-2015",
-   "state": "чака",
-   "at": "",
-   "decisions": 0,
+   "state": "върви",
+   "at": "2020 вид 01 № 540",
+   "decisions": 26,
    "other": 0
   },
   {
@@ -169,7 +169,7 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
-   "decisions": 0,
+   "decisions": 26,
    "other": 0
   },
   {
