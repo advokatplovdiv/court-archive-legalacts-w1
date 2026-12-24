@@ -2,8 +2,8 @@
  "task": 4,
  "year_i": 3,
  "kind_i": 0,
- "n": 891,
- "misses": 6,
+ "n": 1142,
+ "misses": 18,
  "done_tasks": [
   "os_varna",
   "os_sliven",
@@ -11,7 +11,7 @@
   "rs_veliko_tarnovo"
  ],
  "pause_until": 0,
- "cycle_reqs": 389,
+ "cycle_reqs": 909,
  "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
