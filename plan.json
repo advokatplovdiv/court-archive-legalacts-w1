@@ -150,58 +150,6 @@
   "only_decisions": true
  },
  {
-  "court": "rs_provadiya",
-  "label": "РС Провадия",
-  "code": "RC313",
-  "phase": 1,
-  "kinds": [
-   "01",
-   "02"
-  ],
-  "case_years": [
-   2020,
-   2019,
-   2018,
-   2017,
-   2016,
-   2015
-  ],
-  "size_2021": 2597,
-  "only_case_kinds": {
-   "02": [
-    "АНД",
-    "ЧАНД"
-   ]
-  },
-  "only_decisions": true
- },
- {
-  "court": "rs_sevlievo",
-  "label": "РС Севлиево",
-  "code": "RC423",
-  "phase": 1,
-  "kinds": [
-   "01",
-   "02"
-  ],
-  "case_years": [
-   2020,
-   2019,
-   2018,
-   2017,
-   2016,
-   2015
-  ],
-  "size_2021": 2287,
-  "only_case_kinds": {
-   "02": [
-    "АНД",
-    "ЧАНД"
-   ]
-  },
-  "only_decisions": true
- },
- {
   "court": "rs_kozloduy",
   "label": "РС Козлодуй",
   "code": "RC144",
