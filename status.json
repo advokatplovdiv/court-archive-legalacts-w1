@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w1",
- "updated": "2026-12-25 13:47 UTC",
+ "updated": "2026-12-25 14:03 UTC",
  "tasks": [
   {
    "court": "os_varna",
@@ -47,7 +47,7 @@
    "label": "РС Лом",
    "phase": 1,
    "years": "2020-2015",
-   "state": "върви",
+   "state": "готово",
    "at": "",
    "decisions": 2110,
    "other": 0
@@ -57,8 +57,8 @@
    "label": "РС Петрич",
    "phase": 1,
    "years": "2020-2015",
-   "state": "чака",
-   "at": "",
+   "state": "върви",
+   "at": "2019 вид 01 № 1",
    "decisions": 0,
    "other": 0
   },

@@ -1,6 +1,6 @@
 {
- "task": 4,
- "year_i": 6,
+ "task": 5,
+ "year_i": 1,
  "kind_i": 0,
  "n": 1,
  "misses": 0,
@@ -8,13 +8,19 @@
   "os_varna",
   "os_sliven",
   "rs_sliven",
-  "rs_veliko_tarnovo"
+  "rs_veliko_tarnovo",
+  "rs_lom"
  ],
  "pause_until": 0,
- "cycle_reqs": 634,
+ "cycle_reqs": 858,
  "disc": 0,
  "blocked_runs": 0,
- "gapq": [],
+ "gapq": [
+  [
+   5,
+   2020
+  ]
+ ],
  "gapv": 1,
  "gapstats": {
   "os_varna": {
