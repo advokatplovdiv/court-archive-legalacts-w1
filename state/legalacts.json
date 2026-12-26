@@ -1,19 +1,20 @@
 {
- "task": 5,
- "year_i": 6,
- "kind_i": 0,
- "n": 1,
- "misses": 0,
+ "task": 6,
+ "year_i": 0,
+ "kind_i": 1,
+ "n": 60,
+ "misses": 3,
  "done_tasks": [
   "os_varna",
   "os_sliven",
   "rs_sliven",
   "rs_veliko_tarnovo",
-  "rs_lom"
+  "rs_lom",
+  "rs_petrich"
  ],
  "pause_until": 0,
- "cycle_reqs": 656,
- "disc": 0,
+ "cycle_reqs": 1286,
+ "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
  "gapv": 1,
@@ -210,16 +211,5 @@
     "acts": 0
    }
   }
- },
- "vlist": [
-  [
-   2020,
-   "01"
-  ],
-  [
-   2020,
-   "02"
-  ]
- ],
- "vi": 2
+ }
 }
