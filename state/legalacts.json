@@ -2,7 +2,7 @@
  "task": 6,
  "year_i": 5,
  "kind_i": 0,
- "n": 522,
+ "n": 759,
  "misses": 1,
  "done_tasks": [
   "os_varna",
@@ -13,7 +13,7 @@
   "rs_petrich"
  ],
  "pause_until": 0,
- "cycle_reqs": 652,
+ "cycle_reqs": 1129,
  "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
