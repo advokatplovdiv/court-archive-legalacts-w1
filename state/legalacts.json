@@ -1,9 +1,9 @@
 {
- "task": 7,
- "year_i": 6,
+ "task": 8,
+ "year_i": 0,
  "kind_i": 0,
- "n": 1,
- "misses": 0,
+ "n": 417,
+ "misses": 7,
  "done_tasks": [
   "os_varna",
   "os_sliven",
@@ -11,11 +11,12 @@
   "rs_veliko_tarnovo",
   "rs_lom",
   "rs_petrich",
-  "rs_kozloduy"
+  "rs_kozloduy",
+  "rs_chirpan"
  ],
- "pause_until": 0,
- "cycle_reqs": 930,
- "disc": 0,
+ "pause_until": 1798484774.0214646,
+ "cycle_reqs": 1400,
+ "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
  "gapv": 1,
