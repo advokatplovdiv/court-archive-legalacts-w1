@@ -15,7 +15,7 @@
   "rs_chirpan"
  ],
  "pause_until": 0,
- "cycle_reqs": 324,
+ "cycle_reqs": 436,
  "disc": 0,
  "blocked_runs": 0,
  "gapq": [],
@@ -309,5 +309,12 @@
     "acts": 0
    }
   }
- }
+ },
+ "vlist": [
+  [
+   2017,
+   "01"
+  ]
+ ],
+ "vi": 1
 }
