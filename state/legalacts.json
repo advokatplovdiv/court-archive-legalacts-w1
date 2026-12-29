@@ -2,8 +2,8 @@
  "task": 9,
  "year_i": 3,
  "kind_i": 0,
- "n": 227,
- "misses": 1,
+ "n": 475,
+ "misses": 38,
  "done_tasks": [
   "os_varna",
   "os_sliven",
@@ -16,7 +16,7 @@
   "rs_isperih"
  ],
  "pause_until": 0,
- "cycle_reqs": 708,
+ "cycle_reqs": 1231,
  "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
