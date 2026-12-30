@@ -1,8 +1,8 @@
 {
  "task": 9,
  "year_i": 5,
- "kind_i": 0,
- "n": 305,
+ "kind_i": 1,
+ "n": 14,
  "misses": 2,
  "done_tasks": [
   "os_varna",
@@ -16,7 +16,7 @@
   "rs_isperih"
  ],
  "pause_until": 0,
- "cycle_reqs": 424,
+ "cycle_reqs": 1157,
  "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
