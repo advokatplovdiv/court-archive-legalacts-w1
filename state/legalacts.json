@@ -2,8 +2,8 @@
  "task": 10,
  "year_i": 1,
  "kind_i": 0,
- "n": 371,
- "misses": 9,
+ "n": 574,
+ "misses": 8,
  "done_tasks": [
   "os_varna",
   "os_sliven",
@@ -16,8 +16,8 @@
   "rs_isperih",
   "rs_tutrakan"
  ],
- "pause_until": 1798617188.070573,
- "cycle_reqs": 1400,
+ "pause_until": 0,
+ "cycle_reqs": 419,
  "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
