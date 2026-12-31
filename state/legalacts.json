@@ -1,9 +1,9 @@
 {
- "task": 11,
- "year_i": 6,
+ "task": 12,
+ "year_i": 0,
  "kind_i": 0,
- "n": 1,
- "misses": 0,
+ "n": 235,
+ "misses": 14,
  "done_tasks": [
   "os_varna",
   "os_sliven",
@@ -15,11 +15,12 @@
   "rs_chirpan",
   "rs_isperih",
   "rs_tutrakan",
-  "rs_kubrat"
+  "rs_kubrat",
+  "rs_etropole"
  ],
- "pause_until": 0,
- "cycle_reqs": 893,
- "disc": 0,
+ "pause_until": 1798709821.5916295,
+ "cycle_reqs": 1400,
+ "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
  "gapv": 1,
