@@ -1,9 +1,9 @@
 {
  "task": 11,
- "year_i": 5,
- "kind_i": 1,
- "n": 24,
- "misses": 9,
+ "year_i": 6,
+ "kind_i": 0,
+ "n": 1,
+ "misses": 0,
  "done_tasks": [
   "os_varna",
   "os_sliven",
@@ -18,10 +18,15 @@
   "rs_kubrat"
  ],
  "pause_until": 0,
- "cycle_reqs": 362,
- "disc": 1,
+ "cycle_reqs": 893,
+ "disc": 0,
  "blocked_runs": 0,
- "gapq": [],
+ "gapq": [
+  [
+   11,
+   2015
+  ]
+ ],
  "gapv": 1,
  "gapstats": {
   "os_varna": {
