@@ -2,8 +2,8 @@
  "task": 12,
  "year_i": 0,
  "kind_i": 0,
- "n": 3748,
- "misses": 11,
+ "n": 3985,
+ "misses": 0,
  "done_tasks": [
   "os_varna",
   "os_sliven",
@@ -19,7 +19,7 @@
   "rs_etropole"
  ],
  "pause_until": 0,
- "cycle_reqs": 407,
+ "cycle_reqs": 937,
  "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
