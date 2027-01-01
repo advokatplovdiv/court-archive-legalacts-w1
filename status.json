@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w1",
- "updated": "2027-01-01 02:22 UTC",
+ "updated": "2027-01-01 02:54 UTC",
  "tasks": [
   {
    "court": "os_varna",
@@ -9,6 +9,7 @@
    "years": "2020-2015",
    "state": "готово",
    "at": "",
+   "from": "",
    "decisions": 15284,
    "other": 9613
   },
@@ -19,6 +20,7 @@
    "years": "2020-2015",
    "state": "готово",
    "at": "",
+   "from": "",
    "decisions": 2448,
    "other": 1514
   },
@@ -29,7 +31,8 @@
    "years": "2020-2015",
    "state": "готово",
    "at": "",
-   "decisions": 8351,
+   "from": "",
+   "decisions": 8369,
    "other": 0
   },
   {
@@ -39,6 +42,7 @@
    "years": "2020-2015",
    "state": "готово",
    "at": "",
+   "from": "",
    "decisions": 6546,
    "other": 0
   },
@@ -49,6 +53,7 @@
    "years": "2020-2015",
    "state": "готово",
    "at": "",
+   "from": "",
    "decisions": 2110,
    "other": 0
   },
@@ -59,6 +64,7 @@
    "years": "2020-2015",
    "state": "готово",
    "at": "",
+   "from": "",
    "decisions": 1020,
    "other": 0
   },
@@ -69,6 +75,7 @@
    "years": "2020-2015",
    "state": "готово",
    "at": "",
+   "from": "",
    "decisions": 1499,
    "other": 0
   },
@@ -79,6 +86,7 @@
    "years": "2020-2015",
    "state": "готово",
    "at": "",
+   "from": "",
    "decisions": 1100,
    "other": 0
   },
@@ -89,6 +97,7 @@
    "years": "2020-2015",
    "state": "готово",
    "at": "",
+   "from": "",
    "decisions": 822,
    "other": 0
   },
@@ -99,6 +108,7 @@
    "years": "2020-2015",
    "state": "готово",
    "at": "",
+   "from": "",
    "decisions": 1047,
    "other": 0
   },
@@ -109,6 +119,7 @@
    "years": "2020-2015",
    "state": "готово",
    "at": "",
+   "from": "",
    "decisions": 1341,
    "other": 0
   },
@@ -119,6 +130,7 @@
    "years": "2020-2015",
    "state": "готово",
    "at": "",
+   "from": "",
    "decisions": 845,
    "other": 0
   },
@@ -128,8 +140,9 @@
    "phase": 2,
    "years": "2014-2010",
    "state": "върви",
-   "at": "2013 вид 01 № 1087",
-   "decisions": 8351,
+   "at": "2013 вид 01 № 1291",
+   "from": "",
+   "decisions": 8369,
    "other": 0
   },
   {
@@ -139,6 +152,7 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
+   "from": "",
    "decisions": 6546,
    "other": 0
   },
@@ -149,6 +163,7 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
+   "from": "",
    "decisions": 2110,
    "other": 0
   },
@@ -159,6 +174,7 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
+   "from": "",
    "decisions": 1020,
    "other": 0
   },
@@ -169,6 +185,7 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
+   "from": "",
    "decisions": 0,
    "other": 0
   },
@@ -179,6 +196,7 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
+   "from": "",
    "decisions": 0,
    "other": 0
   },
@@ -189,6 +207,7 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
+   "from": "",
    "decisions": 1499,
    "other": 0
   },
@@ -199,6 +218,7 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
+   "from": "",
    "decisions": 1100,
    "other": 0
   },
@@ -209,6 +229,7 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
+   "from": "",
    "decisions": 822,
    "other": 0
   },
@@ -219,6 +240,7 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
+   "from": "",
    "decisions": 1047,
    "other": 0
   },
@@ -229,6 +251,7 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
+   "from": "",
    "decisions": 1341,
    "other": 0
   },
@@ -239,6 +262,7 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
+   "from": "",
    "decisions": 845,
    "other": 0
   },
@@ -249,6 +273,7 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
+   "from": "",
    "decisions": 0,
    "other": 0
   },
@@ -259,6 +284,7 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
+   "from": "",
    "decisions": 0,
    "other": 0
   }
